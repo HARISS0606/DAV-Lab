@@ -1,14 +1,16 @@
-# CS4503: Data Analytics and Visualization — Lab Manual (Experiments 1–3)
+# CS4503: Data Analytics and Visualization — Lab Manual (Experiments 1–5)
 
 Lab manual notebooks for **CS4503: Data Analytics and Visualization**, Chennai Institute of Technology.
 
-This repository currently contains **Experiments 1 to 3**:
+This repository contains **all 5 experiments** from the lab manual:
 
 | # | Experiment | Folder |
 |---|------------|--------|
 | 1 | Installation and Exploration (NumPy, SciPy, Jupyter, Statsmodels, Pandas, Matplotlib, Seaborn, Plotly, Bokeh) | `Experiment-1_Installation_Exploration/` |
 | 2 | Data Handling and Analysis (NumPy arrays, Pandas DataFrames, reading files/Excel/web, Iris descriptive analytics) | `Experiment-2_Data_Handling_Analysis/` |
 | 3 | Statistical Analysis Using Diabetes Datasets (Univariate, Bivariate/Regression, Multiple Regression, Comparison) | `Experiment-3_Statistical_Analysis_Diabetes/` |
+| 4 | Data Visualization and Hypothesis Testing on UCI Diabetes Dataset (Normal Curves, Z-test, T-test, ANOVA) | `Experiment-4_Data_Visualization_Hypothesis_Testing/` |
+| 5 | Model Building and Validation (Linear Models, Logistic Models, Time Series Analysis) | `Experiment-5_Model_Building_Validation/` |
 
 ## Setup
 
@@ -21,7 +23,7 @@ jupyter notebook
 
 ## Outputs
 
-**All three notebooks have already been executed**, so opening them on GitHub (or locally) shows
+**All five notebooks have already been executed**, so opening them on GitHub (or locally) shows
 the real output of every cell — printed statistics, tables, and plots (histograms, boxplots,
 pairplots, regression plots, confusion matrices, etc.) — exactly like the "OUTPUT" sections in the
 original lab manual PDF. You don't need to run anything yourself just to see results; re-run only
@@ -37,9 +39,13 @@ end-to-end and produces real output. They ship inside each experiment folder:
   (columns: `existing_column, another_column, category_column, numeric_column, column1, column2`)
 - `Experiment-2_Data_Handling_Analysis/Google_data.csv` — sample Play-Store-style data for Part C
 - `Experiment-2_Data_Handling_Analysis/data.xlsx` — sample Excel data for Part C
-- `Experiment-3_Statistical_Analysis_Diabetes/uci_diabetes.csv`
-- `Experiment-3_Statistical_Analysis_Diabetes/pima_diabetes.csv`
-  (both with columns: `Glucose, BloodPressure, SkinThickness, Insulin, BMI, DiabetesPedigreeFunction, Age, Outcome`)
+- `uci_diabetes.csv` / `pima_diabetes.csv` — used in Experiments 3, 4, and 5
+  (columns: `Glucose, BloodPressure, SkinThickness, Insulin, BMI, DiabetesPedigreeFunction, Age, Outcome`).
+  The same two files are copied into each of those experiment folders so each one is self-contained.
+- `Experiment-5_Model_Building_Validation/diabetes9.csv` — a synthetic 400-point Glucose **time
+  series** (with a gentle upward trend + a repeating 30-step seasonal pattern) used for Experiment 5
+  Part C, since time-series decomposition/ARIMA needs many sequential readings rather than the
+  ~100-row snapshot datasets used elsewhere.
 
 **If you have the real UCI Diabetes / Pima Indians Diabetes / Google Play Store datasets**, just
 replace these files (same filenames, same column names) and re-run the notebooks — everything will
@@ -63,8 +69,19 @@ DAV-Lab/
 │   └── 1_installation_exploration.ipynb
 ├── Experiment-2_Data_Handling_Analysis/
 │   └── 2_data_handling_analysis.ipynb
-└── Experiment-3_Statistical_Analysis_Diabetes/
-    └── 3_statistical_analysis_diabetes.ipynb
+├── Experiment-3_Statistical_Analysis_Diabetes/
+│   ├── 3_statistical_analysis_diabetes.ipynb
+│   ├── uci_diabetes.csv
+│   └── pima_diabetes.csv
+├── Experiment-4_Data_Visualization_Hypothesis_Testing/
+│   ├── 4_data_visualization_hypothesis_testing.ipynb
+│   ├── uci_diabetes.csv
+│   └── pima_diabetes.csv
+└── Experiment-5_Model_Building_Validation/
+    ├── 5_model_building_validation.ipynb
+    ├── uci_diabetes.csv
+    ├── pima_diabetes.csv
+    └── diabetes9.csv
 ```
 
 ## License
