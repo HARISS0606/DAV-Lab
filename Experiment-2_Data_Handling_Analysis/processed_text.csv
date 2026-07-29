@@ -1,0 +1,51 @@
+App,Category,Rating,Reviews,Size,Installs,Type,Price,Content Rating,Genres,Last Updated,Current Ver,Android Ver
+Sample App 1,GAME,4.9,19992,9M,"100,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 2,FAMILY,3.7,76971,22M,"10,000+",Free,0,Everyone,Art & Design,"January 1, 2018",1.0.0,4.1 and up
+Sample App 3,TOOLS,4.3,1990,19M,"10,000+",Free,0,Everyone,Puzzle,"January 1, 2018",1.0.0,4.1 and up
+Sample App 4,ART_AND_DESIGN,4.9,48300,31M,"100,000+",Free,0,Everyone,Tools,"January 1, 2018",1.0.0,4.1 and up
+Sample App 5,TOOLS,3.2,26441,19M,"10,000+",Free,0,Everyone,Tools,"January 1, 2018",1.0.0,4.1 and up
+Sample App 6,ART_AND_DESIGN,4.9,84986,47M,"10,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 7,GAME,4.4,82721,48M,"10,000+",Free,0,Everyone,Tools,"January 1, 2018",1.0.0,4.1 and up
+Sample App 8,ART_AND_DESIGN,3.1,26395,32M,"10,000+",Free,0,Everyone,Tools,"January 1, 2018",1.0.0,4.1 and up
+Sample App 9,TOOLS,3.6,38168,39M,"100,000+",Free,0,Everyone,Puzzle,"January 1, 2018",1.0.0,4.1 and up
+Sample App 10,TOOLS,4.4,23029,33M,"10,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 11,TOOLS,3.1,18649,12M,"10,000+",Free,0,Everyone,Puzzle,"January 1, 2018",1.0.0,4.1 and up
+Sample App 12,GAME,4.2,85540,46M,"100,000+",Free,0,Everyone,Art & Design,"January 1, 2018",1.0.0,4.1 and up
+Sample App 13,GAME,3.7,99921,26M,"1,000,000+",Free,0,Everyone,Art & Design,"January 1, 2018",1.0.0,4.1 and up
+Sample App 14,FAMILY,4.2,21573,34M,"1,000+",Free,0,Everyone,Art & Design,"January 1, 2018",1.0.0,4.1 and up
+Sample App 15,TOOLS,3.1,39351,39M,"1,000,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 16,ART_AND_DESIGN,4.7,5786,42M,"100,000+",Free,0,Everyone,Tools,"January 1, 2018",1.0.0,4.1 and up
+Sample App 17,GAME,4.9,36454,9M,"1,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 18,TOOLS,4.9,68926,12M,"100,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 19,TOOLS,4.5,8721,23M,"100,000+",Free,0,Everyone,Tools,"January 1, 2018",1.0.0,4.1 and up
+Sample App 20,GAME,3.3,74328,52M,"10,000+",Free,0,Everyone,Puzzle,"January 1, 2018",1.0.0,4.1 and up
+Sample App 21,FAMILY,4.5,82980,25M,"1,000+",Free,0,Everyone,Art & Design,"January 1, 2018",1.0.0,4.1 and up
+Sample App 22,GAME,3.0,85563,42M,"10,000+",Free,0,Everyone,Puzzle,"January 1, 2018",1.0.0,4.1 and up
+Sample App 23,GAME,3.0,30717,18M,"1,000+",Free,0,Everyone,Art & Design,"January 1, 2018",1.0.0,4.1 and up
+Sample App 24,ART_AND_DESIGN,3.6,39120,13M,"100,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 25,ART_AND_DESIGN,4.0,61798,58M,"100,000+",Free,0,Everyone,Art & Design,"January 1, 2018",1.0.0,4.1 and up
+Sample App 26,FAMILY,4.5,82889,47M,"1,000,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 27,TOOLS,4.4,38837,33M,"1,000+",Free,0,Everyone,Puzzle,"January 1, 2018",1.0.0,4.1 and up
+Sample App 28,GAME,3.9,5665,16M,"10,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 29,FAMILY,3.5,44869,17M,"1,000,000+",Free,0,Everyone,Puzzle,"January 1, 2018",1.0.0,4.1 and up
+Sample App 30,ART_AND_DESIGN,5.0,53635,55M,"1,000,000+",Free,0,Everyone,Tools,"January 1, 2018",1.0.0,4.1 and up
+Sample App 31,GAME,3.9,52108,23M,"1,000,000+",Free,0,Everyone,Tools,"January 1, 2018",1.0.0,4.1 and up
+Sample App 32,TOOLS,3.9,15261,29M,"10,000+",Free,0,Everyone,Tools,"January 1, 2018",1.0.0,4.1 and up
+Sample App 33,ART_AND_DESIGN,3.3,536,21M,"1,000,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 34,ART_AND_DESIGN,4.6,68770,34M,"10,000+",Free,0,Everyone,Tools,"January 1, 2018",1.0.0,4.1 and up
+Sample App 35,ART_AND_DESIGN,4.4,47847,11M,"1,000,000+",Free,0,Everyone,Art & Design,"January 1, 2018",1.0.0,4.1 and up
+Sample App 36,FAMILY,3.4,11546,41M,"10,000+",Free,0,Everyone,Puzzle,"January 1, 2018",1.0.0,4.1 and up
+Sample App 37,TOOLS,3.2,28551,33M,"100,000+",Free,0,Everyone,Puzzle,"January 1, 2018",1.0.0,4.1 and up
+Sample App 38,GAME,4.4,79093,51M,"100,000+",Free,0,Everyone,Art & Design,"January 1, 2018",1.0.0,4.1 and up
+Sample App 39,FAMILY,4.3,51037,34M,"100,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 40,FAMILY,3.5,34541,3M,"100,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 41,FAMILY,4.9,8722,34M,"100,000+",Free,0,Everyone,Puzzle,"January 1, 2018",1.0.0,4.1 and up
+Sample App 42,ART_AND_DESIGN,3.3,65465,34M,"1,000,000+",Free,0,Everyone,Tools,"January 1, 2018",1.0.0,4.1 and up
+Sample App 43,TOOLS,3.9,74754,42M,"1,000,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 44,FAMILY,4.9,5119,14M,"1,000,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 45,GAME,3.8,49278,31M,"10,000+",Free,0,Everyone,Art & Design,"January 1, 2018",1.0.0,4.1 and up
+Sample App 46,TOOLS,4.3,54625,34M,"10,000+",Free,0,Everyone,Art & Design,"January 1, 2018",1.0.0,4.1 and up
+Sample App 47,GAME,3.8,82513,14M,"10,000+",Free,0,Everyone,Tools,"January 1, 2018",1.0.0,4.1 and up
+Sample App 48,TOOLS,3.5,29769,53M,"10,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 49,GAME,5.0,85718,27M,"100,000+",Free,0,Everyone,Action,"January 1, 2018",1.0.0,4.1 and up
+Sample App 50,ART_AND_DESIGN,3.8,60122,23M,"100,000+",Free,0,Everyone,Art & Design,"January 1, 2018",1.0.0,4.1 and up

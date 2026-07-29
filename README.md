@@ -19,23 +19,37 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
+## Outputs
+
+**All three notebooks have already been executed**, so opening them on GitHub (or locally) shows
+the real output of every cell — printed statistics, tables, and plots (histograms, boxplots,
+pairplots, regression plots, confusion matrices, etc.) — exactly like the "OUTPUT" sections in the
+original lab manual PDF. You don't need to run anything yourself just to see results; re-run only
+if you want to reproduce or modify them.
+
 ## Datasets
 
-Experiment 3 expects two CSV files placed alongside the notebook (or update the path in the first
-code cell):
+The original UCI/Pima/Google-Play CSV files referenced in the manual weren't included in the PDF,
+so **small sample datasets with matching column names were generated** so every notebook runs
+end-to-end and produces real output. They ship inside each experiment folder:
 
-- `uci_diabetes.csv`
-- `pima_diabetes.csv`
+- `Experiment-2_Data_Handling_Analysis/data.csv` — generic sample data for Part B
+  (columns: `existing_column, another_column, category_column, numeric_column, column1, column2`)
+- `Experiment-2_Data_Handling_Analysis/Google_data.csv` — sample Play-Store-style data for Part C
+- `Experiment-2_Data_Handling_Analysis/data.xlsx` — sample Excel data for Part C
+- `Experiment-3_Statistical_Analysis_Diabetes/uci_diabetes.csv`
+- `Experiment-3_Statistical_Analysis_Diabetes/pima_diabetes.csv`
+  (both with columns: `Glucose, BloodPressure, SkinThickness, Insulin, BMI, DiabetesPedigreeFunction, Age, Outcome`)
 
-Both should contain the columns:
-`Glucose, BloodPressure, SkinThickness, Insulin, BMI, DiabetesPedigreeFunction, Age, Outcome`
+**If you have the real UCI Diabetes / Pima Indians Diabetes / Google Play Store datasets**, just
+replace these files (same filenames, same column names) and re-run the notebooks — everything will
+work unchanged, and the numbers/plots will reflect the real data instead of the sample data.
 
-A `datasets/` folder is included as a place to store these files locally (not tracked by git —
-see `.gitignore`).
+Experiment 2 Part D uses seaborn's built-in Iris dataset loader, so it runs without any external file
+and its output reflects the real Iris dataset.
 
-Experiment 2 Part D uses seaborn's built-in Iris dataset loader, so it runs without any external file.
-Experiment 2 Parts B and C reference a generic `data.csv` / `Google_data.csv` / `data.xlsx` — update
-the filenames/column names to match whatever dataset you're using.
+A `datasets/` folder is also included as an optional place to keep larger dataset files locally
+(git-ignored by default — see `.gitignore`).
 
 ## Structure
 
