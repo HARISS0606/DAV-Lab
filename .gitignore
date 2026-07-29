@@ -1,0 +1,16 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Datasets (add/remove as you like)
+datasets/*.csv
+datasets/*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db

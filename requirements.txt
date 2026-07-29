@@ -1,0 +1,12 @@
+numpy
+scipy
+jupyter
+jupyterlab
+statsmodels
+pandas
+matplotlib
+seaborn
+plotly
+bokeh
+scikit-learn
+openpyxl
